@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethical Non-Monogamy Commandments</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --text-color: #333;
+            --bg-color: #f8f9fa;
+            --glow-duration: 2s;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .table-container {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: bold;
+            position: sticky;
+            top: 0;
+        }
+
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        tr:hover td {
+            background-color: #f5f5f5;
+        }
+
+        .command-number {
+            font-weight: bold;
+            color: var(--secondary-color);
+            min-width: 60px;
+        }
+
+        .command-text {
+            font-style: italic;
+            color: var(--accent-color);
+        }
+
+        .action-point {
+            display: none;
+            font-weight: 500;
+            color: var(--primary-color);
+        }
+
+        /* Image container */
+        .image-container {
+            display: none;
+            justify-content: center;
+            margin-top: 10px;
+            height: 200px;
+            overflow: hidden;
+            border-radius: 8px;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        /* Visual Effects */
+        .glow-effect {
+            animation: glow var(--glow-duration) infinite alternate;
+        }
+
+        @keyframes glow {
+            0% { filter: hue-rotate(0deg); box-shadow: 0 0 10px currentColor; }
+            25% { filter: hue-rotate(90deg); box-shadow: 0 0 20px currentColor; }
+            50% { filter: hue-rotate(180deg); box-shadow: 0 0 30px currentColor; }
+            75% { filter: hue-rotate(270deg); box-shadow: 0 0 20px currentColor; }
+            100% { filter: hue-rotate(360deg); box-shadow: 0 0 10px currentColor; }
+        }
+
+        .color-cycle {
+            animation: colorCycle var(--glow-duration) infinite;
+        }
+
+        @keyframes colorCycle {
+            0% { color: #e74c3c; }
+            25% { color: #f39c12; }
+            50% { color: #27ae60; }
+            75% { color: #3498db; }
+            100% { color: #9b59b6; }
+        }
+
+        /* Voice indicator */
+        .voice-indicator {
+            display: inline-block;
+            margin-left: 10px;
+            font-size: 0.8rem;
+            color: var(--secondary-color);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .voice-active {
+            opacity: 1;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            th, td {
+                padding: 10px;
+            }
+            
+            .image-container {
+                height: 150px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>10 Commandments for Embracing Non-Monogamy After Heartbreak</h1>
+            <p class="subtitle">Focus: Healing, Autonomy, and Ethical Choices</p>
+        </header>
+
+        <div class="table-container">
+            <table id="commandTable">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Commandment</th>
+                        <th>Action Point</th>
+                        <th>Visual Effect</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Command 1 -->
+                    <tr data-command="1">
+                        <td class="command-number">1</td>
+                        <td class="command-text">Reject Monogamy, Not People<br><small>"I release the pressure to 'settle' for one partner. My worth isn't defined by exclusivity."</small></td>
+                        <td class="action-point">Let go of societal expectations. Choose relationships that align with your values, not fear of loneliness.</td>
+                        <td></td>
+                    </tr>
+                    
+                    <!-- Command 2 -->
+                    <tr data-command="2">
+                        <td class="command-number">2</td>
+                        <td class="command-text">Prioritize New Beginnings Over Resentment<br><small>"Ex-partners who cling or sabotage deserve no space in my future. Focus on those who respect my journey."</small></td>
+                        <td class="action-point">Cut ties with anyone blocking your growth. Surround yourself with people who celebrate your evolution.</td>
+                        <td></td>
+                    </tr>
+                    
+                    <!-- Command 3 -->
+                    <tr data-command="3">
+                        <td class="command-number">3</td>
+                        <td class="command-text">Burn Bridges with Toxicity, Not Memories<br><small>"If an ex or third party causes drama, sever ties. My peace is non-negotiable."</small></td>
+                        <td class="action-point">Delete contact, unfollow, and avoid triggers. Protect your mental health fiercely.</td>
+                        <td class="image-container">
+                            <img src="https://picsum.photos/seed/toxicity/400/200.jpg" alt="Toxic Relationship">
+                        </td>
+                    </tr>
+                    
+                    <!-- Command 4 -->
+                    <tr data-command="4">
+                        <td class="command-number">4</td>
+                        <td class="command-text">Age Is a Number, Not a Deadline<br><small>"Moving on isn't about age 30 or any number. It's about readiness to love authentically—whether solo or with many."</small></td>
+                        <td class="action-point">Heal at your pace. Rushing replaces one pain with another.</td>
+                        <td></td>
+                    </tr>
+                    
+                    <!-- Command 5 -->
+                    <tr data-command="5">
+                        <td class="command-number">5</td>
+                        <td class="command-text">Reconciliation Only If Values Align<br><small>"If an ex returns, ask: 'Do they embrace non-monogamy now?' If not, decline. My path isn't theirs to re-enter."</small></td>
+                        <td class="action-point">Set a clear boundary: "I'm committed to ethical non-monogamy. If you can't accept that, we can't reconnect."</td>
+                        <td></td>
+                    </tr>
+                    
+                    <!-- Command 6 -->
+                    <tr data-command="6">
+                        <td class="command-number">6</td>
+                        <td class="command-text">Concubinage: Single & Safe First<br><small>"As a single person, explore connections freely. If attached, honesty with all partners is non-negotiable—no secrets."</small></td>
+                        <td class="action-point">Disclose your relationship style upfront. Avoid hidden arrangements that breed jealousy.</td>
+                        <td class="image-container">
+                            <img src="https://picsum.photos/seed/honesty/400/200.jpg" alt="Relationship Honesty">
+                        </td>
+                    </tr>
+                    
+                    <!-- Command 7 -->
+                    <tr data-command="7">
+                        <td class="command-number">7</td>
+                        <td class="command-text">Respect Mothers, But Defend Your Boundaries<br><small>"My mother's opinion matters, but my life choices are mine. If she invalidates my needs, limit exposure."</small></td>
+                        <td class="action-point">Say: "I hear you, Mom, but I'm building a life that feels true to me. I hope you can support that."</td>
+                        <td></td>
+                    </tr>
+                    
+                    <!-- Command 8 -->
+                    <tr data-command="8">
+                        <td class="command-number">8</td>
+                        <td class="command-text">Pregnancy = Autonomy, Not Control<br><small>"If a partner gets pregnant, their body/choices are theirs. My role is respect, not coercion."</small></td>
+                        <td class="action-point">Support their decision (parenting, adoption, abortion) without judgment. Your involvement is optional.</td>
+                        <td class="image-container">
+                            <img src="https://picsum.photos/seed/pregnancy/400/200.jpg" alt="Pregnancy Choice">
+                        </td>
+                    </tr>
+                    
+                    <!-- Command 9 -->
+                    <tr data-command="9">
+                        <td class="command-number">9</td>
+                        <td class="command-text">Choose Brains Over Broken Hearts<br><small>"Emotional decisions lead to more pain. Prioritize logic: 'Will this add value to my life long-term?'"</small></td>
+                        <td class="action-point">Pause before acting. Ask: "Am I running from pain or building something new?"</td>
+                        <td></td>
+                    </tr>
+                    
+                    <!-- Command 10 -->
+                    <tr data-command="10">
+                        <td class="command-number">10</td>
+                        <td class="command-text">Non-Monogamy Is Freedom, Not Revenge<br><small>"I choose polygamy/concubinage to love expansively—not to 'win' against exes. My joy isn't their loss."</small></td>
+                        <td class="action-point">Date with intention: Seek partners who share your values. Avoid using others to heal past wounds.</td>
+                        <td class="image-container">
+                            <img src="https://picsum.photos/seed/freedom/400/200.jpg" alt="Freedom in Relationships">
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="mindset-shifts">
+            <h2>Key Mindset Shifts</h2>
+            <ul>
+                <li><strong>From Anger to Agency:</strong> Your rage is valid, but channel it into self-improvement, not destruction.</li>
+                <li><strong>Ethics Over Ego:</strong> Non-monogamy requires radical honesty. Lying to partners (or yourself) perpetuates harm.</li>
+                <li><strong>Healing Takes Time:</strong> Moving on isn't linear. Forgive yourself for setbacks. Progress > perfection.</li>
+            </ul>
+            
+            <blockquote>
+                💡 Final Thought: You're not "broken" for wanting multiple partners. You're human for craving connection. The goal isn't to replace pain with chaos—it's to build a life where YOU hold the power.
+            </blockquote>
+            
+            <p>If this resonates, consider therapy to unpack the roots of your anger. A professional can help you navigate these complex emotions safely. 🌱
+        </div>
+    </div>
+
+    <script>
+        // Audio context for voice simulation
+        const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+        
+        // Predefined voice texts for each command
+        const voiceTexts = [
+            "One: Reject monogamy, not people.",
+            "Two: Prioritize new beginnings over resentment.",
+            "Three: Burn bridges with toxicity, not memories.",
+            "Four: Age is a number, not a deadline.",
+            "Five: Reconciliation only if values align.",
+            "Six: Concubinage: single and safe first.",
+            "Seven: Respect mothers, but defend your boundaries.",
+            "Eight: Pregnancy equals autonomy, not control.",
+            "Nine: Choose brains over broken hearts.",
+            "Ten: Non-monogamy is freedom, not revenge."
+        ];
+
+        // Function to simulate AI voice
+        function speak(text) {
+            try {
+                // Create speech synthesis utterance
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.rate = 0.9;
+                utterance.pitch = 1.1;
+                utterance.volume = 0.8;
+                
+                // Add voice characteristics
+                const voices = speechSynthesis.getVoices();
+                if (voices.length > 0) {
+                    utterance.voice = voices[0]; // Use first available voice
+                }
+                
+                speechSynthesis.speak(utterance);
+                
+                return utterance;
+            } catch (error) {
+                console.log("Voice synthesis not supported:", error);
+                return null;
+            }
+        }
+
+        // Function to play tone instead of voice (fallback)
+        function playTone(frequency = 440, duration = 300) {
+            const oscillator = audioContext.createOscillator();
+            const gainNode = audioContext.createGain();
+            
+            oscillator.connect(gainNode);
+            gainNode.connect(audioContext.destination);
+            
+            oscillator.frequency.value = frequency;
+            oscillator.type = 'sine';
+            
+            gainNode.gain.setValueAtTime(0.3, audioContext.currentTime);
+            gainNode.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + duration / 1000);
+            
+            oscillator.start(audioContext.currentTime);
+            oscillator.stop(audioContext.currentTime + duration / 1000);
+        }
+
+        // Table interaction handler
+        document.getElementById('commandTable').addEventListener('click', function(e) {
+            const row = e.target.closest('tr');
+            if (!row) return;
+            
+            const commandNum = parseInt(row.dataset.command);
+            const commandText = row.querySelector('.command-text');
+            const actionPoint = row.querySelector('.action-point');
+            const imageContainer = row.querySelector('.image-container');
+            const effectCell = row.cells[3];
+            
+            // Toggle command text and action point
+            if (commandText.style.display === 'none') {
+                commandText.style.display = 'block';
+                actionPoint.style.display = 'none';
+            } else {
+                commandText.style.display = 'none';
+                actionPoint.style.display = 'block';
+            }
+            
+            // Show/hide image
+            if (imageContainer && imageContainer.children.length > 0) {
+                imageContainer.style.display = imageContainer.style.display === 'flex' ? 'none' : 'flex';
+            }
+            
+            // Apply visual effects
+            if (effectCell) {
+                // Remove existing effects
+                effectCell.classList.remove('glow-effect', 'color-cycle');
+                
+                // Add new effects
+                setTimeout(() => {
+                    effectCell.classList.add('glow-effect');
+                    effectCell.classList.add('color-cycle');
+                }, 100);
+            }
+            
+            // Trigger voice narration
+            const voiceIndicator = document.createElement('span');
+            voiceIndicator.className = 'voice-indicator';
+            voiceIndicator.textContent = '🔊 Speaking...';
+            row.appendChild(voiceIndicator);
+            
+            // Play voice or tone
+            const utterance = speak(voiceTexts[commandNum - 1]);
+            if (utterance) {
+                utterance.onstart = () => voiceIndicator.classList.add('voice-active');
+                utterance.onend = () => {
+                    voiceIndicator.classList.remove('voice-active');
+                    setTimeout(() => voiceIndicator.remove(), 1000);
+                };
+            } else {
+                playTone(440 + (commandNum * 50), 500);
+                voiceIndicator.classList.add('voice-active');
+                setTimeout(() => {
+                    voiceIndicator.classList.remove('voice-active');
+                    setTimeout(() => voiceIndicator.remove(), 1000);
+                }, 600);
+            }
+        });
+
+        // Initialize table with proper display
+        document.querySelectorAll('.command-text').forEach((el, index) => {
+            el.style.display = 'block';
+        });
+        
+        document.querySelectorAll('.action-point').forEach(el => {
+            el.style.display = 'none';
+        });
+    </script>
+</body>
+</html>
